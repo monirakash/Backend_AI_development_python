@@ -17,3 +17,5 @@ print(f"Average mark is {total/length}")
 
 
 
+
+
